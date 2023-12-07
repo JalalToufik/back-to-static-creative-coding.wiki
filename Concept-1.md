@@ -39,6 +39,37 @@
 
 # 3. Bouwen
 
+Dit is mijn `Keyframe drop animatie`:
+
+```
+
+    @keyframes drop {
+        0% {
+            transform: translateY(-100vh);
+            animation-timing-function: ease-in; 
+        }
+        40% {
+            transform: translateY(-30vh);
+            animation-timing-function: ease-in; 
+        }
+        65% {
+            transform: translateY(-20vh);
+            animation-timing-function: ease-in; 
+        }
+        82% {
+            transform: translateY(-10vh);
+            animation-timing-function: ease-in; 
+        }
+        92% {
+            transform: translateY(-5vh);
+            animation-timing-function: ease-in; 
+        }
+        25%, 55%, 75%, 87%, 97%, 100% {
+            transform: translateY(0);
+            animation-timing-function: ease-out; 
+        }
+```
+
 
 ***
 
