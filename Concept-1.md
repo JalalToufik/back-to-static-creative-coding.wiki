@@ -76,8 +76,17 @@ Dit is mijn `Keyframe drop animatie`:
 
 # 4. Integreren 
 
+* Live gezet in Vercel:
+
+<img width="1469" alt="Scherm­afbeelding 2023-12-07 om 21 17 29" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/990f030e-4e24-4c20-9510-0967148723f8">
+
+
 ***
 
 
 # 5. Testen 
+
+* User-test:
+
+
 
