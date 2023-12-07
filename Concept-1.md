@@ -25,10 +25,15 @@
 
 * Schets jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem je schets op in de wiki.
 
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/fec1affe-004a-4a64-b4a7-b8d390b708ea)
+
 
 ## Breakdown schets
 
-* Maak een breakdown schets waarin je onderzoekt hoe je jouw concept met HTML, CSS en Javascript kunt implementeren. Neem ook jouw breakdown schets op in je wiki.
+* Ik ga gebruik maken van `keyframes`, zodat ik de letters kan laten vallen en stuiteren.
+
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/7e5f06e0-fd4e-4456-8ea6-4768e0967088)
+
 
 ***
 
