@@ -39,7 +39,12 @@
 
 # 3. Bouwen
 
-Dit is mijn `Keyframe drop animatie`:
+Dit is mijn `Keyframe drop animatie` stuiterend komt het uit de lucht vallen:
+
+![Scherm­afbeelding 2023-12-07 om 21 18 49](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/a63c754d-6170-4107-acdb-2644f3d9a2ca)
+
+
+
 
 ```
 
