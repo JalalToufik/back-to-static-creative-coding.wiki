@@ -89,9 +89,18 @@ Dit is mijn `Keyframe drop animatie` stuiterend komt het uit de lucht vallen:
 ***
 
 
-# 5. Testen 
+# 5. Presenteren 
 
-* User-test:
+* Tijdens de code-review ben ik mijn werk gaan presenteren voor eerste jaars studenten. Hier heb ik feedback ontvangen voor mijn interactie die ik heb toegepast op basis van de "Concept Roulette".
+
+**Feedback:**
+
+* Letters mogen wel meer letterlijk neervallen.
+* De text lijkt nog te vrolijk en mogen nog wel meer effect hebben dat ze kapot gaan.
+* Video kwaliteit is te laag
+* Lijkt te veel op een oude powerpoint presentatie.
+
+
 
 
 
