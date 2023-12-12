@@ -27,13 +27,11 @@
 
 * Hier ben ik in Figma gaan ontwerpen naar aanleiding van mijn gekregen thema. Hierbij mijn eerste versie:
 
-![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/c84ed0a8-c7fc-41d0-9a1c-ffd184a3fd7a)
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/2ea4befa-b31b-4658-b074-189e0f55d4aa)
 
 * Vond het nog best saai dus heb er nog een achtergrond bij gedaan: 
 
-![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/57e6624e-4a08-45ef-b084-f5ef39c34452)
-
-
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/fc331e86-37b8-4d42-8853-86ff44f2c882)
 
 ## Breakdown schets
 
