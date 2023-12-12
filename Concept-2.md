@@ -27,7 +27,11 @@
 
 * Hier ben ik in Figma gaan ontwerpen naar aanleiding van mijn gekregen thema. Hierbij mijn eerste versie:
 
-<img width="741" alt="Scherm­afbeelding 2023-12-12 om 21 52 27" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/afddc8a2-c317-42ee-8eb7-1e9f138a2801">
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/c84ed0a8-c7fc-41d0-9a1c-ffd184a3fd7a)
+
+* Vond het nog best saai dus heb er nog een achtergrond bij gedaan: 
+
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/57e6624e-4a08-45ef-b084-f5ef39c34452)
 
 
 
