@@ -2,12 +2,21 @@
 
 ## Concept Roulette
 
-* 
+<img width="1252" alt="Scherm­afbeelding 2023-12-11 om 15 20 44" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/e7fa2e19-edae-4a41-8da4-4019f4023c89">
+
+* Syzygal: Het woord "syzygal" is gerelateerd aan "syzygy," wat een astronomische term is die verwijst naar de uitlijning van drie hemellichamen, meestal de zon, de maan en de aarde. In bredere zin kan het verwijzen naar elke rechte lijn configuratie van hemellichamen.
+
+* Scandinavian: "Scandinavisch" verwijst naar de culturele, historische en taalkundige regio in Noord-Europa, waaronder landen als Zweden, Noorwegen, Denemarken, Finland en IJsland. Scandinavisch design staat bijvoorbeeld bekend om zijn eenvoud, minimalisme en functionele aspecten.
+
+* Modernist: "Modernistisch" verwijst naar een culturele, artistieke en intellectuele beweging die opkwam aan het einde van de 19e en het begin van de 20e eeuw. Modernisme wordt gekenmerkt door het breken met traditionele stijlen en het verkennen van nieuwe vormen van expressie. Het heeft verschillende vakgebieden beïnvloed, waaronder kunst, literatuur, architectuur en design.
+
+* Radial Layout: Een "radiale indeling" is een ontwerp- of organisatieopstelling waarbij elementen zijn gepositioneerd rond een centraal punt, uitstralend in een circulair of radiaal patroon. Deze opstelling wordt vaak gebruikt in grafisch ontwerp, gebruikersinterfaces, datavisualisatie en organisatiestructuren om een visueel aantrekkelijke en georganiseerde schikking te creëren.
 
 ## Moodboard
 
-* 
+* Hier heb ik inspiratie opgehaald op de termen die ik heb gekregen uit de roulette. 
 
+<img width="506" alt="Scherm­afbeelding 2023-12-12 om 21 52 54" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/3d76820d-e8e2-4bde-ab6b-ffac202f1023">
 
 ***
 
@@ -16,12 +25,17 @@
 
 ## Concept schetsen 
 
-* Schets jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem je schets op in de wiki.
+* Hier ben ik in Figma gaan ontwerpen naar aanleiding van mijn gekregen thema. Hierbij mijn eerste versie:
+
+<img width="741" alt="Scherm­afbeelding 2023-12-12 om 21 52 27" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/afddc8a2-c317-42ee-8eb7-1e9f138a2801">
+
 
 
 ## Breakdown schets
 
 * Maak een breakdown schets waarin je onderzoekt hoe je jouw concept met HTML, CSS en Javascript kunt implementeren. Neem ook jouw breakdown schets op in je wiki.
+
+
 
 ***
 
