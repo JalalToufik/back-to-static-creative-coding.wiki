@@ -23,7 +23,14 @@
 
 # 2. Ontwerpen
 
-## Concept schetsen 
+## Breakdown schets
+
+* Hier heb ik mijn breakdown geschetst aan de hand van mijn analyse die ik heb gemaakt op mijn nieuwe thema:
+
+![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/3ec3994b-1bfc-4e32-a92e-f624ac77b544)
+
+
+## Figma design
 
 * Hier ben ik in Figma gaan ontwerpen naar aanleiding van mijn gekregen thema. Hierbij mijn eerste versie:
 
@@ -33,9 +40,6 @@
 
 ![image](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/fc331e86-37b8-4d42-8853-86ff44f2c882)
 
-## Breakdown schets
-
-* Maak een breakdown schets waarin je onderzoekt hoe je jouw concept met HTML, CSS en Javascript kunt implementeren. Neem ook jouw breakdown schets op in je wiki.
 
 
 
