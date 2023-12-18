@@ -42,10 +42,35 @@
 
 
 
-
 ***
 
 # 3. Bouwen
+
+* Ik ben mijn site verder gaan opzetten in drie concepten, waarbij ik dus nu mijn ontwerp ga bouwen op de pagina: Concept 2. Dit heb ik gedaan doormiddel van de radial design die ik heb ontworpen nu toe te passen in HMTL/CSS. 
+
+* Voor de radial cirkel, ben ik `clamp` gaan gebruiken, zo dat deze aardig responsive is. Ik begreep dit in eerste instantie niet zo goed, maar nu wel stukken beter:
+
+```
+    .circle{
+        position: absolute;
+        width: clamp(10em, 40vw, 35em);
+        height: clamp(10em, 40vw, 35em);
+        border-radius: 50%;
+        background-color: #0B3A35;
+
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap-reverse;
+        align-content: flex-start;
+    }
+```
+
+![Scherm­afbeelding 2023-12-18 om 11 58 24](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/e1affc78-a916-4e57-bdac-9dbab540b68d)
+
+
+
+
+
 
 
 ***
