@@ -2,11 +2,20 @@
 
 ## Concept Roulette
 
-* 
+* Mijn nieuwe thema is: `Whimsical brutalist wave`
+![Scherm­afbeelding 2023-12-19 om 17 15 38](https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/904a50b6-2017-4c51-8ec8-a18f880e3e67)
+
+* Whimsical: Is een Engels woord dat in het Nederlands vertaald kan worden als grillig, speels of grappig. Het verwijst naar iets dat onverwacht, eigenzinnig of fantasierijk is. 
+
+* Brutalist: Is een grafisch ontwerp waar gebruikt word gemaakt van grote, eenvoudige vormen. Daarbij is het ook gebruikelijk om kleuren te gebruiken die krachtig en opvallend zijn. Dat geeft uiteindelijk ruwe uitstraling van brutalisme.
+
 
 ## Moodboard
 
-* 
+* Inspo 3:
+
+<img width="413" alt="Scherm­afbeelding 2023-12-19 om 17 44 23" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/8055e611-a516-4540-b493-d6c265f116df">
+
 
 ***
 
