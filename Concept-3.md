@@ -22,9 +22,11 @@
 
 # 2. Ontwerpen
 
-## Concept schetsen 
+## Concept figma design 
 
-* Schets jouw concept. Bedenk welke interacties, animaties en geluidsondersteuning je nodig hebt. Neem je schets op in de wiki.
+* Hier ben ik mijn design gaan maken in figma:
+
+<img width="580" alt="Scherm­afbeelding 2023-12-19 om 19 56 50" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/3ef58666-be2c-49c6-a4bb-fbef352d6543">
 
 
 ## Breakdown schets
