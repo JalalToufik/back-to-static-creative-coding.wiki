@@ -26,7 +26,8 @@
 
 * Hier ben ik mijn design gaan maken in figma:
 
-<img width="580" alt="Scherm­afbeelding 2023-12-19 om 19 56 50" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/3ef58666-be2c-49c6-a4bb-fbef352d6543">
+
+<img width="507" alt="Scherm­afbeelding 2023-12-19 om 20 13 34" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/a1dadd89-7b14-406a-9313-b9ebb8466d8d">
 
 
 ## Breakdown schets
