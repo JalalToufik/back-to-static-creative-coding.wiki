@@ -38,6 +38,22 @@
 
 # 3. Bouwen
 
+* LCH kleur code:
+
+```
+    :root{
+        --dark-blue: lch(6 10 223);
+        --regular-blue: lch(54 30 216);
+        --light-blue: lch(93 22.34 211.51);
+    }
+
+```
+
+* Wave animatie:
+
+<img width="774" alt="Scherm­afbeelding 2023-12-22 om 12 16 06" src="https://github.com/JalalToufik/back-to-static-creative-coding/assets/112856590/b0f5f862-4340-46eb-a72d-7417d3678c69">
+
+
 
 ***
 
